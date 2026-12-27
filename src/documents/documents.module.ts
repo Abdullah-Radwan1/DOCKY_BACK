@@ -7,7 +7,7 @@ import { DocumentUploadService } from './services/document-upload.service';
 import { PdfValidatorService } from './services/pdf-validator.service';
 import { PdfExtractorService } from './services/pdf-extractor.service';
 import { ChunkingService } from './services/chunking.service';
-import { DocumentExpirySchedulerService } from './services/document-expiry-scheduler.service';
+// import { DocumentExpirySchedulerService } from './services/document-expiry-scheduler.service';
 import { PolicyModule } from '../policy/policy.module';
 import { NotificationsModule } from '../notifications/notifications.module';
 import { AiModule } from '../ai/ai.module';
@@ -26,7 +26,7 @@ import { AiModule } from '../ai/ai.module';
     PdfValidatorService,
     PdfExtractorService,
     ChunkingService,
-    DocumentExpirySchedulerService,
+    // DocumentExpirySchedulerService,
   ],
   exports: [DocumentsService, DocumentUploadService],
 })
